@@ -4,6 +4,6 @@ Theia is an image processing pipeline. Initially developed to support the [Float
 1. An API for modifying the configuration objects and making requests
 1. Asynchronous workers to perform requests stored in task queues
 
-Theia is a microservice intended to run on the microservices kube. As such, it can either be [run locally](Running-Locally) or can be [run using docker](Run-In-Docker), which will automatically provide database support, an app node, and a worker node.
+Theia is a microservice intended to run on the microservices kube. As such, it can either be [run locally](Running-Locally) or can be [run using docker](Run-In-Docker), which will automatically provide database support, an app node, and a worker node. Libraries were chosen to replace Ruby libraries with similar functionality.
 
 [Resources](Resources)
