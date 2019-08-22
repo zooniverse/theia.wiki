@@ -77,3 +77,9 @@ Run the Celery worker locally (does not apply migrations):
 Run the tests locally, including coverage calculation:
 
 `pipenv run migrate && pipenv run tests`
+
+Run a test marked with `@pytest.mark.focus`:
+
+`pipenv shell`
+
+`pytest -m focus`
