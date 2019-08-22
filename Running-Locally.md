@@ -1,4 +1,4 @@
-### Local environment
+## Required services
 
 Make sure that you have an entry in your `/etc/hosts` file that looks like this:
 
@@ -32,6 +32,8 @@ Install the current version of redis:
 
 `brew install redis`
 
+## Required Libraries
+
 Install GIS related dependencies:
 
 `brew install postgis gdal`
@@ -39,6 +41,8 @@ Install GIS related dependencies:
 Install other related dependencies:
 
 `brew install libtiff`
+
+## Language and dependencies
 
 Ensure that you have a modern python (note, you can also use `pyenv` for this but it's a little trickier to set up):
 
@@ -59,6 +63,8 @@ To drop or create the local DB that theia will be using:
 `pipenv run create_local_db`
 
 `pipenv run drop_local_db`
+
+## How to Run
 
 Run Django app locally (applying migrations if necessary):
 
