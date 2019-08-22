@@ -1,6 +1,7 @@
 Welcome to the theia wiki!
 
-Theia is an image processing pipeline. Initially developed to support the [Floating Forests](https://www.zooniverse.org/projects/zooniverse/floating-forests) project, the idea is to create a multi-tenant/multi-pipeline service for satellite image acquisition into the Zooniverse patterned after [Caesar](http://github.com/zooniverse/caesar). Because GIS and image processing are both done more readily in Python than in Ruby, that is our implementation language. We retain the ideas of:
+Theia is an image processing pipeline. Initially developed to support the [Floating Forests](https://www.zooniverse.org/projects/zooniverse/floating-forests) project, the idea is to create a multi-tenant/multi-pipeline service for satellite image acquisition into the Zooniverse patterned after [Caesar](http://github.com/zooniverse/caesar). Because GIS and image processing are both done more readily in Python than in Ruby, Python 3 is our implementation language. From Caesar, we retain the ideas of:
+
 1. configuration objects stored in the database
 1. an API for modifying the configuration objects and making requests
 1. asynchronous workers to perform requests
