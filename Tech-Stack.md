@@ -18,3 +18,5 @@ libtiff      | Advanced GeoTIFF handling
 numpy        | Advanced GeoTIFF handling
 libgdal      | Coastline projection
 pyproj       | Coordinate conversion
+pytest       | Unit testing
+flake8       | Linting
