@@ -103,6 +103,16 @@ The Floating Forests development `Pipeline` follows (with `PipelineStage`s inlin
             {
               "type": "PipelineStage",
               "id": "5"
+              "attributes": {
+                  "sort_order": 6,
+                  "output_format": null,
+                  "operation": "panoptes_operations.upload_subject",
+                  "select_images": [
+                      "composite",
+                      "tiles/*.jpg"
+                  ],
+                  "config": {}
+                  }
             }
           ]
         }
