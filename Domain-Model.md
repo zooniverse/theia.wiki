@@ -8,7 +8,7 @@ Represents a set of image processing operations. Owned by a `Project`, owns mult
 
 ## PipelineStage
 
-Represents a single, configurable operation to be performed in sequence by Theia on a working directory of images called a `JobBundle`. Owned by a `Pipeline`.
+Represents a single, configurable operation to be performed in sequence by Theia on a working directory of images called a `JobBundle`. Owned by a `Pipeline`. The parameters for a `PipelineStage` are used to construct each sequential [Operation](Operations) to be performed by a `Pipeline`
 
 ## ImageryRequest
 
