@@ -81,6 +81,7 @@ The Floating Forests development `Pipeline` follows (with `PipelineStage`s inlin
                       "tile_overlap": 50,
                       "output_directory": "tiles"
                   }
+              }
             },
             {
               "type": "PipelineStage",
