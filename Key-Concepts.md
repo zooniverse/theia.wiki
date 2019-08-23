@@ -14,6 +14,10 @@ The [domain model](Domain-Model) of the Django app specifies the objects for cre
 
 Each discrete operation on a JobBundle is represented by an [operation](Operations). Operations implement the `AbstractOperation` class.
 
+## Tasks
+
+Celery tasks are specified in files named `tasks.py`. Tasks that will likely be shared by all adapters are placed in `/theia/tasks.py`, while tasks specific to a given adapter (like USGS' task `wait_for_scene`) can be specified from within that adapter's code.
+
 ## Tests
 
 The test suite is in this folder and can be invoked by `pipenv run tests`
