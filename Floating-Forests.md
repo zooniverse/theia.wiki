@@ -1,4 +1,4 @@
-The Floating Forests development `Pipeline` follows (with `PipelineStage`s inlined for clarity):
+The Floating Forests development `Pipeline` follows (with `PipelineStage`s inlined for clarity; note that I can't promise this is valid JSON):
 
 ```json
      {
@@ -48,7 +48,22 @@ The Floating Forests development `Pipeline` follows (with `PipelineStage`s inlin
             },
             {
               "type": "PipelineStage",
-              "id": "4"
+              "id": "4",
+              "attributes": {
+                  "sort_order": 3,
+                  "output_format": "png",
+                  "operation": "image_operations.compose_images",
+                  "select_images": [
+                      "swir-1",
+                      "nir",
+                      "blue"
+                  ],
+                  "config": {
+                      "red": "swir-1",
+                      "blue": "blue",
+                      "green": "nir",
+                      "filename": "composite"
+                  }
             },
             {
               "type": "PipelineStage",
