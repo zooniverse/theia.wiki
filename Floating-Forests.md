@@ -1,4 +1,4 @@
-The Floating Forests development `Pipeline` follows (with `PipelineStage`s inlined for clarity; note that I can't promise this is valid JSON):
+The Floating Forests development `Pipeline` follows (with `PipelineStage`s inlined for clarity, you can't actually just post this into the API and expect it to work):
 
 ```json
 {
