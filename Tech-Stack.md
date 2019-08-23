@@ -17,7 +17,7 @@ SocialAuth   | Web user OAuth integration to Panoptes
 Pillow       | Image processing
 libtiff      | Advanced GeoTIFF handling
 numpy        | Advanced GeoTIFF handling
-libgdal      | Coastline projection
+libgdal      | Coastline projection, someday?
 pyproj       | Coordinate conversion
 pytest       | Unit testing
 flake8       | Linting
