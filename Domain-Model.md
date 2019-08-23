@@ -12,7 +12,7 @@ Represents a single, configurable operation to be performed in sequence by Theia
 
 ## ImageryRequest
 
-Represents a single request to a single imaging `Pipeline` to process one or more scenes from a specified location. Belongs to a `Project` and `Pipeline`. Produces associated `RequestedScene` objects (for USGS scenes) and `JobBundles`
+Represents a single request to a single imaging `Pipeline` to process one or more scenes from a specified location. Belongs to a `Project` and `Pipeline`. Produces associated `RequestedScene` objects (for USGS scenes) and `JobBundle`s. Saving an `ImageryRequest` object automatically queues a `locate_scenes` task.
 
 ## RequestedScene
 
@@ -20,4 +20,4 @@ Specific to USGS adapter. Represents a pending request to USGS for imagery. Belo
 
 ## JobBundle
 
-Represents a location where processing operations are occurring. All `PipelineStage`s will be applied to a `JobBundle` in order. Belongs to a `Pipeline` and an `ImageryRequest`. Has an associated `PipelineStage` called `current_stage` to indicate its progress in the processing pipeline.
+Represents a location where processing operations are occurring. All `PipelineStage`s will be applied to a `JobBundle` in order. Belongs to a `Pipeline` and an `ImageryRequest`. Has an associated `PipelineStage` called `current_stage` to indicate its progress in the processing pipeline. Saving a `JobBundle` automatically queues a `process_bundle` task.
