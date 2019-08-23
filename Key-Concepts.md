@@ -18,6 +18,13 @@ Each discrete operation on a JobBundle is represented by an [operation](Operatio
 
 Celery tasks are specified in files named `tasks.py`. Tasks that will likely be shared by all adapters are placed in `/theia/tasks.py`, while tasks specific to a given adapter (like USGS' task `wait_for_scene`) can be specified from within that adapter's code.
 
+* Shared Tasks
+  * theia.tasks.locate_scenes - Invoke an adapter to find scenes to be processed by the bundle
+  * theia.tasks.process_bundle - Given a JobBundle representing a single scene to be processed, invoke the adapter to retrieve the files, unarchive them, and push them through the pipeline's `PipelineStage`
+
+* USGS Tasks
+  * theia.adapters.usgs.tasks.wait_for_scene - Check to see if a requested scene has been processed by USGS and is ready for download
+
 ## Tests
 
 The test suite is in this folder and can be invoked by `pipenv run tests`
