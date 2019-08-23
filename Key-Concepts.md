@@ -1,6 +1,6 @@
 ## The API
 
-In the `/theia` folder is a Django app that encapsulates access to the configuration objects and allows the creation of imagery requests. The API can be accessed at http://localhost:8080/api
+In the `/theia` folder is a Django app that encapsulates access to the configuration objects and allows the creation of imagery requests. It doesn't do any actual work by itself, instead pushing it into a Celery queue for a worker instance to process. The API can be accessed at http://localhost:8080/api
 
 ### Domain Model
 
