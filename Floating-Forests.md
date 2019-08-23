@@ -64,6 +64,7 @@ The Floating Forests development `Pipeline` follows (with `PipelineStage`s inlin
                       "green": "nir",
                       "filename": "composite"
                   }
+              },
             },
             {
               "type": "PipelineStage",
