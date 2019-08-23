@@ -119,3 +119,5 @@ The Floating Forests development `Pipeline` follows (with `PipelineStage`s inlin
   }
 }
 ```
+
+Note that the inputs to each stage/operation, which are specified in the `select_images` array, are purely symbolic or user defined. All name resolution, including symbolic resolution and version resolution, is handled by the pipeline.
