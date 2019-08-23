@@ -5,7 +5,7 @@ An Operation is a distinct transformation performed on a the work directory for 
 * * gis_operations.compute_lat_lon: given a csv file, pass over the csv file and calculate latitudes and longitudes for the corner points.
 * Image Operations
 * * image_operations.resize_image: resize the specified image[s] to the specified dimensions
-* * image_operations.
+* * image_operations.remap_image: map the specified image[s] from one color space to another using the method provided by the adapter associated with this request
 * Panoptes Operations
 * * panoptes_operations.upload_subject: upload a given subject to Panoptes, creating a subject set if necessary
 * * panoptes_operations.upload_manifest: (forthcoming)
