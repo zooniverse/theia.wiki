@@ -84,8 +84,21 @@ The Floating Forests development `Pipeline` follows (with `PipelineStage`s inlin
               }
             },
             {
-              "type": "PipelineStage",
-              "id": "8"
+               "type": "PipelineStage",
+               "id": "8",
+               "attributes": {
+                   "sort_order": 5,
+                   "output_format": "csv",
+                   "operation": "gis_operations.compute_corners",
+                   "select_images": [
+                       "composite"
+                   ],
+                   "config": {
+                       "tile_size": 500,
+                       "tile_overlap": 50,
+                      "output_filename": "utm"
+                  }
+              }
             },
             {
               "type": "PipelineStage",
