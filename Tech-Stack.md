@@ -4,6 +4,7 @@ Library/Tool | Purpose
 -------------|-------
 Docker       | Container format
 Kubernetes   | Container host
+Pipenv       | Package management, virtual environment
 Postgres     | Database
 Gunicorn     | Web server (production)
 Django       | App framework / ORM
