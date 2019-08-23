@@ -1,4 +1,4 @@
-The Floating Forests development pipeline follows:
+The Floating Forests development `Pipeline` follows (with `PipelineStage`s inlined for clarity):
 
 ```json
      {
