@@ -15,7 +15,18 @@ The Floating Forests development pipeline follows:
           "data": [
             {
               "type": "PipelineStage",
-              "id": "2"
+              "id": "2",
+              "attributes": {
+                  "sort_order": 1,
+                  "output_format": null,
+                  "operation": "image_operations.remap_image",
+                  "select_images": [
+                      "swir-1",
+                      "nir",
+                      "blue"
+                  ],
+                  "config": {}
+              },
             },
             {
               "type": "PipelineStage",
