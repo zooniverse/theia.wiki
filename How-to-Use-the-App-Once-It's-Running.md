@@ -14,7 +14,8 @@
     - operation is a name (see keys in operations/__init__.py)
     - cannot supply selected images or config (have to create these through the console or the admin UI)
     - set the correct pipeline (the one you just made)
-    - each one has config, which can be determined from what keys are referenced by self.config in the operation
+    - The final pipeline stage should be an "upload to panoptes" pipeline stage for the purposes of adding subject sets to panoptes.
+    - each pipeline stage has config, which can be determined from what keys are referenced by self.config in the operation
         - for example, remapping images takes select_images, which ref
         ers to an array of strings from the set specified in the adapter like "green" or "blue"
         - Some config variables (those that or lists or json blobs) must be set through the console or the Admin UI rather than through the API UI. These include:
@@ -33,7 +34,7 @@ $ pipenv run console
 >>> p.config
 {}
 ```
-    - The final pipeline stage should be an "upload to panoptes" pipeline stage for the purposes of adding subject sets to panoptes.
+    
 5. Create Imagery Request (this is what a client researcher would do)
     adapter name: usgs for now (valid values in adapters/__init__.py)
     dataset name: find in thea adapter.py file for the type of adapter you used, the keys of DATASET_LOOKUP
