@@ -17,6 +17,22 @@
     - each one has config, which can be determined from what keys are referenced by self.config in the operation
         - for example, remapping images takes select_images, which ref
         ers to an array of strings from the set specified in the adapter like "green" or "blue"
+        - Some config variables (those that or lists or json blobs) must be set through the console or the Admin UI rather than through the API UI. These include:
+            - selected images on the pipeline stage
+            - config on the pipeline stage
+
+Example of setting these variables in the console:
+```
+$ pipenv run console
+ >>> p = PipelineStage.objects.get(pk=2)
+>>> p
+<PipelineStage: PipelineStage object (2)>
+>>> p.config = {}
+>>> p.save()
+>>> p = PipelineStage.objects.get(pk=2)
+>>> p.config
+{}
+```
     - The final pipeline stage should be an "upload to panoptes" pipeline stage for the purposes of adding subject sets to panoptes.
 5. Create Imagery Request (this is what a client researcher would do)
     adapter name: usgs for now (valid values in adapters/__init__.py)
