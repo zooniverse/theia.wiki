@@ -1,5 +1,7 @@
 You're making an app and it's supposed to get data from Panoptes.
 
+Intro to the structure of OAuth2: https://www.rubytapas.com/2020/03/23/understanding-oauth2-with-horses/
+
 1. Create a user in Panoptes with the permissions that you want the app to have.
 1. Log in as this user and go to https://panoptes.zooniverse.org/oauth/applications.
 1. Create a new application. 
