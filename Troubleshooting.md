@@ -1,6 +1,8 @@
 That dingdang "Library not loaded" thing from openssl:
 
-`brew uninstall openssl; brew uninstall openssl; brew install https://github.com/tebelorg/Tump/releases/download/v1.0.0/openssl.rb
+```
+brew uninstall openssl; brew uninstall openssl; brew install https://github.com/tebelorg/Tump/releases/download/v1.0.0/openssl.rb
+```
 
 If that doesn't work, it's because you are on a newer version of Homebrew that doesn't let you shove non-checksummed dependencies into your path. So instead of the above command you have to do:
 
