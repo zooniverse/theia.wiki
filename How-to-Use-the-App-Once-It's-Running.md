@@ -1,12 +1,12 @@
 0. (if running locally) run the app with `pipenv run server`. If you've spun up the app with `docker-compose`, then the app is already running.
 1. To log in, go to HOME (http://localhost:8080) and log in with Panoptes.
 2. Create a project (ID must match the ID of the associated project in panoptes, name can be anything)
-3. Create a a pipeline (
+3. Create a a pipeline 
     - name can be anything,
     - workflow is optional BUT
     - multiple subject sets will create a subject set for each scene, which all contain about 1,000 tiles
         and the workflow id is used somehow in this
-    - DO NOT SET the subject set ID
+     - **IMPORTANT!!! DO NOT SET the subject set ID**
     - Set the correct project
 4. Create Pipeline Stages
     - sort order is the order this stage will be run in
@@ -16,8 +16,7 @@
     - set the correct pipeline (the one you just made)
     - The final pipeline stage should be an "upload to panoptes" pipeline stage for the purposes of adding subject sets to panoptes.
     - each pipeline stage has config, which can be determined from what keys are referenced by self.config in the operation
-        - for example, remapping images takes select_images, which ref
-        ers to an array of strings from the set specified in the adapter like "green" or "blue"
+        - for example, remapping images takes select_images, which refers to an array of strings from the set specified in the adapter like "green" or "blue"
         - Some config variables (those that or lists or json blobs) must be set through the console or the Admin UI rather than through the API UI. These include:
             - selected images on the pipeline stage
             - config on the pipeline stage
