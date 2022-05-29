@@ -1,3 +1,5 @@
+## Creation 
+
 0. (if running locally) run the app with `pipenv run server`. If you've spun up the app with `docker-compose`, then the app is already running.
 1. To log in, go to HOME (http://localhost:8080) and log in with Panoptes.
 2. Create a project (ID must match the ID of the associated project in panoptes, name can be anything)
@@ -33,6 +35,8 @@ $ pipenv run console
 >>> p.config
 {}
 ```
+
+## Testing
     
 5. Create Imagery Request (this is what a client researcher would do)
     adapter name: usgs for now (valid values in adapters/__init__.py)
